@@ -1,28 +1,35 @@
 <template>
-  <div id="app">
-    <img alt="Vue logo" src="./assets/logo.png">
-    <HelloWorld msg="Welcome to Your Vue.js App"/>
-  </div>
+  <ProductDisplay />
 </template>
 
-<script>
-import HelloWorld from './components/HelloWorld.vue'
-
-export default {
-  name: 'App',
-  components: {
-    HelloWorld
-  }
-}
+<script setup>
+import ProductDisplay from './components/ProductDisplay.vue';
 </script>
 
 <style>
-#app {
-  font-family: Avenir, Helvetica, Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-align: center;
-  color: #2c3e50;
-  margin-top: 60px;
+/* Reset CSS dasar untuk browser */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
 }
+
+/* Import font dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+/* --- Color Palette Variables --- */
+:root {
+  --blue-dark: #002772;
+  --pink-light: #FDE2FF;
+  --white: #FFFFFF;
+  --pink-dark: #720060;
+  --blue-light: #D6E6FF;
+  --black-light: #3F3F3F;
+  --grey: #DCDCDC;
+  --grey-light: #EFEFEF;
+}
+
+/* --- Theme Classes (Global) --- */
+.men-theme { background-color: var(--blue-light); }
+.women-theme { background-color: var(--pink-light); }
+.unavailable-theme { background-color: var(--grey); }
 </style>
